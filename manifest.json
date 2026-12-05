@@ -1,0 +1,21 @@
+
+{
+    "name": "Movimente-se!",
+    "short_name": "Movimente-se",
+    "description": "Aplicativo de corrida, caminhada e bem-estar.",
+    "lang": "pt-BR",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#f3f6f2",
+    "theme_color": "#244b38",
+    "icons": [
+        {
+            "src": "icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}

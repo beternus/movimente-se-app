@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#244b38">
+
+    <title>Movimente-se!</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icon.svg">
+</head>
+
+<body>
+
+    <header>
+        <h1>MOVIMENTE-SE!</h1>
+        <p>Sua saúde começa com movimento.</p>
+    </header>
+
+    <main>
+
+        <section id="inicio">
+            <h2>Bem-vindo!</h2>
+            <p>Escolha sua atividade e comece a se movimentar.</p>
+            <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=900"
+                 alt="Pessoa correndo ao ar livre">
+        </section>
+
+        <section id="atividades">
+            <h2>Atividades</h2>
+
+            <div class="card">
+                <h3>🏃 Corrida</h3>
+                <p>Melhora o condicionamento físico, a resistência e a saúde cardiovascular.</p>
+            </div>
+
+            <div class="card">
+                <h3>🚶 Caminhada</h3>
+                <p>Ajuda na circulação, no controle do estresse e na qualidade de vida.</p>
+            </div>
+        </section>
+
+        <section id="cronometro">
+            <h2>Cronômetro</h2>
+
+            <select id="atividade">
+                <option value="Corrida">Corrida</option>
+                <option value="Caminhada">Caminhada</option>
+            </select>
+
+            <div id="tempo">00:00:00</div>
+
+            <button id="iniciar">Iniciar</button>
+            <button id="pausar">Pausar</button>
+            <button id="zerar">Zerar</button>
+
+            <input type="number" id="distancia"
+                   placeholder="Distância em km"
+                   min="0.01" step="0.01">
+
+            <button id="salvar">Salvar atividade</button>
+            <p id="mensagem"></p>
+        </section>
+
+        <section id="progresso">
+            <h2>Meu progresso</h2>
+
+            <div class="card">
+                <p>Distância total</p>
+                <strong id="totalKm">0 km</strong>
+            </div>
+
+            <div class="card">
+                <p>Atividades realizadas</p>
+                <strong id="totalAtividades">0</strong>
+            </div>
+
+            <h3>Histórico</h3>
+            <div id="historico"></div>
+        </section>
+
+        <section id="dicas">
+            <h2>Dicas de saúde</h2>
+
+            <div class="card">
+                <p>💧 Mantenha-se hidratado.</p>
+                <p>🥗 Tenha uma alimentação equilibrada.</p>
+                <p>😴 Respeite seu descanso.</p>
+                <p>👟 Utilize calçados adequados.</p>
+                <p>🌳 Pratique atividades respeitando seus limites.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#atividades">Atividades</a>
+        <a href="#cronometro">Cronômetro</a>
+        <a href="#progresso">Progresso</a>
+        <a href="#dicas">Dicas</a>
+    </nav>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
