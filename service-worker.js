@@ -1,5 +1,5 @@
 
-const CACHE = "movimente-se-v2";
+const CACHE = "movimente-se-v3";
 
 const ARQUIVOS = [
     "./",
